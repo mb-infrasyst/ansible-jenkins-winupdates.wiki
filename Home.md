@@ -22,6 +22,8 @@ show jenkins
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/3fc0fdf3-93bf-47a2-9acd-0bf53e13e887)
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/f08b8437-1d0d-4126-9837-7f4ee591457f)
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/22ea9d58-2427-4081-8568-904ed762b0cb)
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/ef949fe4-4134-4e71-918d-9de6a3f7324c)
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/b0cf5be9-2461-4c0c-91ae-687a7333eec4)
 
 
 
