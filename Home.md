@@ -1,7 +1,7 @@
 ### Welcome to the ansible-jenkins-winupdates wiki!
 
-Introduction: <br>
-This project outlines an approach to automate Windows Server updates using Ansible and Jenkins. It serves as a practical guide for setting up Ansible playbooks and integrating them with Jenkins pipelines. The focus is on automating update tasks for Windows Servers, ensuring efficiency and security. Key elements include managing Ansible configurations, secure authentication with Kerberos, and leveraging Jenkins for continuous deployment. This guide is aimed at IT professionals seeking to enhance their automation capabilities in Windows environments.
+Introduction:<br>
+This project outlines an approach to automate Windows Server updates using Ansible and Jenkins, executed on Ubuntu Server 20.04. It serves as a practical guide for setting up Ansible playbooks and integrating them with Jenkins pipelines. The focus is on automating update tasks for Windows Servers, ensuring efficiency and security. Key elements include managing Ansible configurations on Ubuntu Server 20.04, secure authentication with Kerberos, and leveraging Jenkins for continuous deployment. This guide is aimed at IT professionals seeking to enhance their automation capabilities in Windows environments, utilizing Ubuntu Server as the underlying OS.
 
 1. Listing Ansible Directory<br>
 Description: This step shows the use of ls -l to display the contents of the Ansible folder, including playbook files and Ansible-related files and folders.<br>
@@ -50,6 +50,6 @@ Description: Showcasing a pipeline configuration in Jenkins using Groovy syntax,
 Description: Displaying the console output in Jenkins, which is essential for troubleshooting and understanding the execution flow of pipelines.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/b0cf5be9-2461-4c0c-91ae-687a7333eec4)
 
-Conclusion<br>
-This project effectively demonstrated the automation of Windows Server updates using Ansible and Jenkins. We covered essential processes, from setting up Ansible playbooks specifically for Windows updates to configuring Jenkins pipelines for streamlined automation. This integration of Ansible with Jenkins CI/CD emphasizes an efficient method for updating Windows Servers, highlighting the importance of structured processes in modern DevOps. The project lays a practical foundation for further advancements in automating Windows environments within Cloud Engineering and DevOps fields.
+Conclusion:<br>
+This project effectively demonstrated the automation of Windows Server updates using Ansible and Jenkins on Ubuntu Server 20.04. We covered essential processes, from setting up Ansible playbooks specifically for Windows updates to configuring Jenkins pipelines for streamlined automation. This integration, executed on Ubuntu Server 20.04, highlights an efficient method for updating Windows Servers, emphasizing the value of structured processes in modern DevOps. The project lays a practical foundation for further advancements in automating Windows environments within Cloud Engineering and DevOps fields, utilizing Ubuntu Server as the base operating system
 
