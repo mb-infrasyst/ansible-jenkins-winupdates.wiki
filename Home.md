@@ -3,7 +3,7 @@
 Introduction:<br>
 This project outlines an approach to automate Windows Server updates using Ansible and Jenkins, executed on Ubuntu Server 20.04. It serves as a practical guide for setting up Ansible playbooks and integrating them with Jenkins pipelines. The focus is on automating update tasks for Windows Servers, ensuring efficiency and security. Key elements include managing Ansible configurations on Ubuntu Server 20.04, secure authentication with Kerberos, and leveraging Jenkins for continuous deployment. This guide is aimed at IT professionals seeking to enhance their automation capabilities in Windows environments, utilizing Ubuntu Server as the underlying OS.
 
-<span style="color:red;">This text will be red</span><br>
+> :warning: **Warning:** This action is irreversible!
 
 1. Listing Ansible Directory<br>
 Description: This step shows the use of ls -l to display the contents of the Ansible folder, including playbook files and Ansible-related files and folders.<br>
