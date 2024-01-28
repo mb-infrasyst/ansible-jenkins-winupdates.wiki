@@ -27,6 +27,10 @@ Description: The use of `ls -l` to list the inventory files, providing a clear v
 Description: Displaying the contents of one of the inventory files using `cat` to understand the structure and hosts defined.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/0270bf0b-58d5-4753-9925-abd8c3b5810c)
 
+5. Prepare Windows server for ansible<br>
+Description: Create a domain account in AD and add the account to the local Administrators group in the server, this way you do not have to grant high domain priviledges at domain level. Run the powershell script provided by Ansible to prepare the windows host.<br>
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/54ab17f0-b6f8-412f-a79c-290a4af9694b)
+
 6. Kerberos Authentication with kinit<br>
 Description: This step involves using the `kinit` command to authenticate to Kerberos, a critical step for secure communications.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/3e1bb044-af54-4fe4-ba3f-d52fc14a85ca)
