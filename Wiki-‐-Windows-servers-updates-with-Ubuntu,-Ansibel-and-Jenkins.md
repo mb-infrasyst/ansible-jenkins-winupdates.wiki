@@ -27,32 +27,32 @@ Description: The use of `ls -l` to list the inventory files, providing a clear v
 Description: Displaying the contents of one of the inventory files using `cat` to understand the structure and hosts defined.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/0270bf0b-58d5-4753-9925-abd8c3b5810c)
 
-5. Prepare Windows server for ansible<br>
+6. Prepare Windows server for ansible<br>
 Description: Create a domain account in AD and add the account to the local Administrators group in the server, this way you do not have to grant high domain priviledges at domain level. Run the powershell script provided by Ansible to prepare the windows host.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/54ab17f0-b6f8-412f-a79c-290a4af9694b)
 
-6. Kerberos Authentication with kinit<br>
+7. Kerberos Authentication with kinit<br>
 Description: This step involves using the `kinit` command to authenticate to Kerberos, a critical step for secure communications.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/3e1bb044-af54-4fe4-ba3f-d52fc14a85ca)
 
-7. Running an Ansible Play<br>
+8. Running an Ansible Play<br>
 Description: Demonstrating the execution of an Ansible playbook, showcasing the command and its real-time output.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/5debbc47-839e-4ce1-9dfb-8cc5bc822c9d)
 
-8. Jenkins Login for Ansible Management<br>
+9. Jenkins Login for Ansible Management<br>
 Description: This step shows the Jenkins login screen, a graphical interface used for managing Ansible plays using pipelines.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/3fc0fdf3-93bf-47a2-9acd-0bf53e13e887)
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/f08b8437-1d0d-4126-9837-7f4ee591457f)
 
-9. Pipeline Configuration with Hidden Credentials<br>
+10. Pipeline Configuration with Hidden Credentials<br>
 Description: Displaying a pipeline configuration in Jenkins, highlighting how usernames and passwords are kept hidden or provided during runtime.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/22ea9d58-2427-4081-8568-904ed762b0cb)
 
-10. Groovy Syntax in Pipeline Configuration<br>
+11. Groovy Syntax in Pipeline Configuration<br>
 Description: Showcasing a pipeline configuration in Jenkins using Groovy syntax, demonstrating the flexibility and power of Jenkins pipelines.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/ef949fe4-4134-4e71-918d-9de6a3f7324c)
 
-11. Viewing Console Output in Jenkins<br>
+12. Viewing Console Output in Jenkins<br>
 Description: Displaying the console output in Jenkins, which is essential for troubleshooting and understanding the execution flow of pipelines.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/b0cf5be9-2461-4c0c-91ae-687a7333eec4)
 
