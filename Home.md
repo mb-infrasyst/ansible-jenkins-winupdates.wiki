@@ -26,10 +26,12 @@ Description: Displaying the contents of one of the inventory files using `cat` t
 Description: This step involves using the `kinit` command to authenticate to Kerberos, a critical step for secure communications.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/3e1bb044-af54-4fe4-ba3f-d52fc14a85ca)
 
-run play on ubuntu
+7. Running an Ansible Play<br>
+Description: Demonstrating the execution of an Ansible playbook, showcasing the command and its real-time output.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/5debbc47-839e-4ce1-9dfb-8cc5bc822c9d)
 
-show jenkins
+8. Jenkins Login for Ansible Management<br>
+Description: This step shows the Jenkins login screen, a graphical interface used for managing Ansible plays using pipelines.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/3fc0fdf3-93bf-47a2-9acd-0bf53e13e887)
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/f08b8437-1d0d-4126-9837-7f4ee591457f)
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/22ea9d58-2427-4081-8568-904ed762b0cb)
