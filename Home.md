@@ -1,6 +1,7 @@
 Welcome to the ansible-jenkins-winupdates wiki!
 
-
+1. Title: Listing Ansible Directory<br>
+Description: This step shows the use of ls -l to display the contents of the Ansible folder, including playbook files and Ansible-related files and folders.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/f18287ff-619d-435d-874b-0ac2fdd70d21)
 
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/fd92666d-d26c-4dcf-98c1-25aae2acddab)
