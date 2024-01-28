@@ -2,23 +2,24 @@ Welcome to the ansible-jenkins-winupdates wiki!
 
 1. Listing Ansible Directory<br>
 Description: This step shows the use of ls -l to display the contents of the Ansible folder, including playbook files and Ansible-related files and folders.<br>
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/f18287ff-619d-435d-874b-0ac2fdd70d21)
 
 2. Checking Playbook Output for Windows Updates<br>
 Description: Here, we use cat to view the output of the playbook, focusing on tasks related to installing Windows updates and performing a reboot.<br>
-![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/f18287ff-619d-435d-874b-0ac2fdd70d21)
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/fd92666d-d26c-4dcf-98c1-25aae2acddab)
 
 3. Viewing Group Variables<br>
 Description: This step involves using `cat` to display the contents of the `group_vars` file, a key component in managing playbooks.<br>
-![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/fd92666d-d26c-4dcf-98c1-25aae2acddab)
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/82787264-e596-4a02-8120-b91e2d25f95c)
 
 4. Inventory Files Overview<br>
 Description: The use of `ls -l` to list the inventory files, providing a clear view of the available hosts and groups for Ansible.<br>
-![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/82787264-e596-4a02-8120-b91e2d25f95c)
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/e1f6f2b8-2726-48b5-aeac-38b2f7ce1b1b)
 
 
 5. Examining an Inventory File<br>
 Description: Displaying the contents of one of the inventory files using `cat` to understand the structure and hosts defined.<br>
-![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/e1f6f2b8-2726-48b5-aeac-38b2f7ce1b1b)
+
 
 
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/03270843-f33d-4f9e-87d6-eb87aa2e51ee)
