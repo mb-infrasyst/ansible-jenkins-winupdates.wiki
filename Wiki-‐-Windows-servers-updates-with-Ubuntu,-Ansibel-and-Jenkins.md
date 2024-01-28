@@ -25,7 +25,7 @@ Description: The use of `ls -l` to list the inventory files, providing a clear v
 
 5. Examining an Inventory File<br>
 Description: Displaying the contents of one of the inventory files using `cat` to understand the structure and hosts defined.<br>
-![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/32985b99-2d82-4e7f-8094-5e718ae95361)
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/0270bf0b-58d5-4753-9925-abd8c3b5810c)
 
 6. Kerberos Authentication with kinit<br>
 Description: This step involves using the `kinit` command to authenticate to Kerberos, a critical step for secure communications.<br>
