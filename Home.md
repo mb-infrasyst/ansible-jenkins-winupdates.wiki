@@ -1,4 +1,7 @@
-Welcome to the ansible-jenkins-winupdates wiki!
+### Welcome to the ansible-jenkins-winupdates wiki!
+
+Introduction: <br>
+This project outlines an approach to automate Windows Server updates using Ansible and Jenkins. It serves as a practical guide for setting up Ansible playbooks and integrating them with Jenkins pipelines. The focus is on automating update tasks for Windows Servers, ensuring efficiency and security. Key elements include managing Ansible configurations, secure authentication with Kerberos, and leveraging Jenkins for continuous deployment. This guide is aimed at IT professionals seeking to enhance their automation capabilities in Windows environments.
 
 1. Listing Ansible Directory<br>
 Description: This step shows the use of ls -l to display the contents of the Ansible folder, including playbook files and Ansible-related files and folders.<br>
