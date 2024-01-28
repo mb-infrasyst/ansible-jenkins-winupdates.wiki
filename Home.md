@@ -37,10 +37,14 @@ Description: This step shows the Jenkins login screen, a graphical interface use
 
 9. Pipeline Configuration with Hidden Credentials<br>
 Description: Displaying a pipeline configuration in Jenkins, highlighting how usernames and passwords are kept hidden or provided during runtime.<br>
-
-
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/22ea9d58-2427-4081-8568-904ed762b0cb)
+
+10. Groovy Syntax in Pipeline Configuration<br>
+Description: Showcasing a pipeline configuration in Jenkins using Groovy syntax, demonstrating the flexibility and power of Jenkins pipelines.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/ef949fe4-4134-4e71-918d-9de6a3f7324c)
+
+11. Viewing Console Output in Jenkins<br>
+Description: Displaying the console output in Jenkins, which is essential for troubleshooting and understanding the execution flow of pipelines.<br>
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/b0cf5be9-2461-4c0c-91ae-687a7333eec4)
 
 
