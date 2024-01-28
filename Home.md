@@ -10,3 +10,18 @@ Welcome to the ansible-jenkins-winupdates wiki!
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/e1f6f2b8-2726-48b5-aeac-38b2f7ce1b1b)
 
 ![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/03270843-f33d-4f9e-87d6-eb87aa2e51ee)
+
+
+kinit
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/3e1bb044-af54-4fe4-ba3f-d52fc14a85ca)
+
+run play on ubuntu
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/5debbc47-839e-4ce1-9dfb-8cc5bc822c9d)
+
+show jenkins
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/3fc0fdf3-93bf-47a2-9acd-0bf53e13e887)
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/f08b8437-1d0d-4126-9837-7f4ee591457f)
+![image](https://github.com/mb-infrasyst/ansible-jenkins-winupdates/assets/45152194/22ea9d58-2427-4081-8568-904ed762b0cb)
+
+
+
